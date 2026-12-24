@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 73302,
-  "lastUpdate": "2026-12-24T01:01:07.657Z",
+  "totalItems": 73316,
+  "lastUpdate": "2026-12-24T07:06:34.150Z",
   "data": [
     {
       "id": 3360689775,
@@ -293210,6 +293210,62 @@
     {
       "id": 103926423168901,
       "name": "Hallway Hop"
+    },
+    {
+      "id": 111217046622903,
+      "name": "[OG] Jada Malay cheer"
+    },
+    {
+      "id": 120087368677636,
+      "name": "Innocent Cute Standing Idle Emote"
+    },
+    {
+      "id": 130337301577065,
+      "name": "Cute Swaying Head Idle Emote"
+    },
+    {
+      "id": 124394146592090,
+      "name": "Cute Swaying Innocent Idle"
+    },
+    {
+      "id": 138952023720241,
+      "name": "Cute Shy Standing Emote"
+    },
+    {
+      "id": 100230459567732,
+      "name": "Into You Dance"
+    },
+    {
+      "id": 81205141460633,
+      "name": "Doom Dance GeGe"
+    },
+    {
+      "id": 109690140915858,
+      "name": "Joseph Poses"
+    },
+    {
+      "id": 123713058780572,
+      "name": "Dança na madrugada abandonada"
+    },
+    {
+      "id": 71646376417092,
+      "name": "Dança andar de ladinho"
+    },
+    {
+      "id": 108588805730797,
+      "name": "Dança na ponta do pé "
+    },
+    {
+      "id": 115900949065392,
+      "name": "Sassy Runway Spin Dance"
+    },
+    {
+      "id": 119299032148902,
+      "name": "Who, Me? Cute Dance"
+    },
+    {
+      "id": 73981899766478,
+      "name": "Smooth Hip Sway Dance"
     }
   ]
 }
